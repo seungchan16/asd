@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>서승찬의 포트폴리오</title>
+
+  <!-- Open Graph (카카오톡, SNS 링크 공유 시 미리보기 카드 설정) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://seungchan16.github.io/" />
+  <meta property="og:title" content="서승찬의 포트폴리오" />
+  <meta property="og:description" content="한신대 AISW대학 1학년이 만든 첫 웹사이트입니다." />
+  <meta property="og:image" content="https://seungchan16.github.io/og-image.png" />
+
+  <!-- 트위터(X) 카드 설정 -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="서승찬의 포트폴리오" />
+  <meta name="twitter:description" content="한신대 AISW대학 1학년이 만든 첫 웹사이트입니다." />
+  <meta name="twitter:image" content="https://seungchan16.github.io/og-image.png" />
+
+  <!-- 폰트 -->
+  <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Pretendard', -apple-system, BlinkMacSystemFont, system-ui, Roboto, sans-serif;
+      background-color: #f4f6f9;
+      color: #1f2937;
+      line-height: 1.6;
+    }
+
+    /* 상단 어두운 네이비 헤더 */
+    header {
+      background-color: #111827;
+      color: #ffffff;
+      text-align: center;
+      padding: 72px 20px;
+    }
+
+    header h1 {
+      font-size: 2.3rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      margin-bottom: 12px;
+    }
+
+    header p {
+      font-size: 1.05rem;
+      color: #9ca3af;
+      font-weight: 400;
+    }
+
+    /* 메인 카드 컨테이너 */
+    main {
+      max-width: 880px;
+      margin: 36px auto 64px;
+      padding: 0 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #e5e7eb;
+      border-radius: 14px;
+      padding: 32px 36px;
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.03);
+    }
+
+    .card h2 {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: #4361ee;
+      margin-bottom: 18px;
+    }
+
+    .card p {
+      font-size: 1rem;
+      color: #374151;
+    }
+
+    /* 기술 스택 뱃지 */
+    .skills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .skill-badge {
+      background-color: #eef2ff;
+      color: #3b5bdb;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 7px 14px;
+      border-radius: 8px;
+    }
+
+    /* 프로젝트 항목 */
+    .project-item {
+      padding: 16px 0;
+    }
+
+    .project-item:first-of-type {
+      padding-top: 0;
+    }
+
+    .project-item + .project-item {
+      border-top: 1px solid #f3f4f6;
+    }
+
+    .project-item h3 {
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #111827;
+      margin-bottom: 6px;
+    }
+
+    .project-item p {
+      font-size: 0.95rem;
+      color: #4b5563;
+    }
+
+    /* GitHub 프로필 이동 버튼 */
+    .github-btn {
+      display: inline-block;
+      margin-top: 16px;
+      background-color: #4361ee;
+      color: #ffffff;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 600;
+      padding: 12px 22px;
+      border-radius: 8px;
+      transition: background-color 0.2s ease;
+    }
+
+    .github-btn:hover {
+      background-color: #3651d4;
+    }
+
+    /* 모바일 대응 */
+    @media (max-width: 600px) {
+      header {
+        padding: 52px 16px;
+      }
+      header h1 {
+        font-size: 1.8rem;
+      }
+      .card {
+        padding: 24px 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>서승찬의 포트폴리오</h1>
+    <p>한신대 AISW대학 1학년이 만든 첫 웹사이트입니다.</p>
+  </header>
+
+  <main>
+    <!-- 소개 섹션 -->
+    <section class="card">
+      <h2>소개</h2>
+      <p>
+        안녕하세요! 한신대학교 AI·SW대학에서 전공을 공부하고 있는 서승찬입니다.
+        수업과 개인 프로젝트를 통해 웹과 소프트웨어 개발 역량을 키우고 있습니다.
+      </p>
+    </section>
+
+    <!-- 기술 스택 섹션 -->
+    <section class="card">
+      <h2>기술 스택</h2>
+      <div class="skills">
+        <span class="skill-badge">HTML</span>
+        <span class="skill-badge">CSS</span>
+        <span class="skill-badge">JavaScript</span>
+        <span class="skill-badge">Python</span>
+        <span class="skill-badge">C</span>
+        <span class="skill-badge">SQL</span>
+      </div>
+    </section>
+
+    <!-- 프로젝트 섹션 -->
+    <section class="card">
+      <h2>프로젝트</h2>
+
+      <div class="project-item">
+        <h3>개인 포트폴리오 웹사이트</h3>
+        <p>GitHub Pages를 통해 직접 배포한 첫 번째 웹사이트입니다.</p>
+      </div>
+
+      <div class="project-item">
+        <h3>전공 실습 코드 아카이브</h3>
+        <p>알고리즘, 자료구조, 프로그래밍 기초 실습 기록입니다.</p>
+      </div>
+
+      <a class="github-btn" href="https://github.com/seungchan16" target="_blank" rel="noopener noreferrer">
+        GitHub 프로필 이동
+      </a>
+    </section>
+  </main>
+
+</body>
+</html>
